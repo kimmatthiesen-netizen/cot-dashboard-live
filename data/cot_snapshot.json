@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T20:05:18Z",
+  "generated_at_utc": "2026-12-05T02:28:22Z",
   "source_url": "https://publicreporting.cftc.gov/resource/udgc-27he.json",
   "history_weeks": 208,
   "market_order": [
@@ -15,7 +15,7 @@
   ],
   "meta": {
     "timezone": "America/New_York",
-    "next_cot_release_utc": "2026-12-04T20:30:00Z",
+    "next_cot_release_utc": "2026-12-11T20:30:00Z",
     "refresh_policy": "Hourly during US cash session, plus post-CFTC Friday refresh."
   },
   "markets": {
@@ -25,23 +25,17 @@
       "symbol": "DIA",
       "contract_code": "12460+",
       "market_name": "DJIA Consolidated - CHICAGO BOARD OF TRADE",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": -1070,
-        "leveraged_net": 4451,
-        "open_interest": 88772,
-        "asset_mgr_change": 6626,
-        "leveraged_change": 1825,
-        "open_interest_change": 476
+        "asset_mgr_net": 2319,
+        "leveraged_net": 1750,
+        "open_interest": 93568,
+        "asset_mgr_change": 3389,
+        "leveraged_change": -2701,
+        "open_interest_change": 4796
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": 7356,
-          "leveraged_net": 885,
-          "open_interest": 40889
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": 7493,
@@ -1283,45 +1277,51 @@
           "asset_mgr_net": -1070,
           "leveraged_net": 4451,
           "open_interest": 88772
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 2319,
+          "leveraged_net": 1750,
+          "open_interest": 93568
         }
       ],
       "cot_bias": {
-        "score": 58,
-        "label": "NEUTRAL",
+        "score": 62,
+        "label": "BULLISH",
         "components": {
-          "institutional_pressure": 46,
-          "fast_money_pressure": 66,
-          "position_momentum": 100,
-          "alignment": 20
+          "institutional_pressure": 58,
+          "fast_money_pressure": 56,
+          "position_momentum": 59,
+          "alignment": 100
         },
         "extremes": {
-          "asset_manager_percentile_3y": 6,
-          "leveraged_percentile_3y": 76
+          "asset_manager_percentile_3y": 21,
+          "leveraged_percentile_3y": 60
         }
       },
       "intraday": {
         "symbol": "DIA",
         "label": "Dow Jones",
-        "as_of_utc": "2026-12-04T20:04:46Z",
-        "last_price": 507.6002,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 507.56,
         "day_change_pct": -0.81,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 511.1851,
-          "price_vs_vwap_pct": -0.7,
+          "vwap": 510.1322,
+          "price_vs_vwap_pct": -0.5,
           "opening_range_high": 513.65,
           "opening_range_low": 510.75,
           "opening_range_state": "Below OR Low",
-          "ema20": 508.7277,
-          "ema50": 509.6364,
+          "ema20": 507.985,
+          "ema50": 508.9036,
           "ema_stack": "Bear Stack",
           "pivot": 510.3217,
-          "price_vs_pivot_pct": -0.53,
+          "price_vs_pivot_pct": -0.54,
           "prior_day_high": 511.815,
           "prior_day_low": 507.51,
-          "price_vs_prior_high_pct": -0.82,
-          "price_vs_prior_low_pct": 0.02,
+          "price_vs_prior_high_pct": -0.83,
+          "price_vs_prior_low_pct": 0.01,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -1449,7 +1449,7 @@
             {
               "t": "2026-12-04T16:30:00Z",
               "p": 510.75,
-              "v": 13729
+              "v": 13679
             },
             {
               "t": "2026-12-04T16:35:00Z",
@@ -1604,7 +1604,7 @@
             {
               "t": "2026-12-04T19:05:00Z",
               "p": 509.0704,
-              "v": 5349
+              "v": 5309
             },
             {
               "t": "2026-12-04T19:10:00Z",
@@ -1649,21 +1649,76 @@
             {
               "t": "2026-12-04T19:50:00Z",
               "p": 508.835,
-              "v": 5620
+              "v": 7478
             },
             {
               "t": "2026-12-04T19:55:00Z",
-              "p": 508.18,
-              "v": 30594
+              "p": 508.25,
+              "v": 30652
             },
             {
               "t": "2026-12-04T20:00:00Z",
-              "p": 507.5,
-              "v": 12973
+              "p": 507.6002,
+              "v": 15441
             },
             {
-              "t": "2026-12-04T20:04:46Z",
-              "p": 507.6002,
+              "t": "2026-12-04T20:05:00Z",
+              "p": 507.69,
+              "v": 14308
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 507.395,
+              "v": 20361
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 507.52,
+              "v": 19947
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 506.71,
+              "v": 34130
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 506.86,
+              "v": 17035
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 507.32,
+              "v": 134631
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 507.79,
+              "v": 83718
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 507.8,
+              "v": 17605
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 508.14,
+              "v": 32705
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 508.0,
+              "v": 52333
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 507.73,
+              "v": 79686
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 507.56,
               "v": 0
             }
           ],
@@ -2062,15 +2117,15 @@
         }
       },
       "confluence": {
-        "score": 32,
+        "score": 34,
         "label": "BEARISH",
-        "cot_score": 58,
+        "cot_score": 62,
         "technical_score": 0,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bearish: favor failed bounces below 511.19.",
+        "headline": "Bias bearish: favor failed bounces below 510.13.",
         "bullets": [
-          "Short bias below VWAP 511.19.",
+          "Short bias below VWAP 510.13.",
           "Acceleration setup under OR low 510.75.",
           "If price reclaims and holds above VWAP, stand down."
         ]
@@ -2082,23 +2137,17 @@
       "symbol": "QQQ",
       "contract_code": "20974+",
       "market_name": "NASDAQ-100 Consolidated - CHICAGO MERCANTILE EXCHANGE",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": 88059,
-        "leveraged_net": -3576,
-        "open_interest": 340451,
-        "asset_mgr_change": 3678,
-        "leveraged_change": 8892,
-        "open_interest_change": 26133
+        "asset_mgr_net": 84244,
+        "leveraged_net": -15249,
+        "open_interest": 332018,
+        "asset_mgr_change": -3815,
+        "leveraged_change": -11673,
+        "open_interest_change": -8433
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": 4065,
-          "leveraged_net": -6429,
-          "open_interest": 50020
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": 3929,
@@ -3340,45 +3389,51 @@
           "asset_mgr_net": 88059,
           "leveraged_net": -3576,
           "open_interest": 340451
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 84244,
+          "leveraged_net": -15249,
+          "open_interest": 332018
         }
       ],
       "cot_bias": {
-        "score": 74,
-        "label": "BULLISH",
+        "score": 52,
+        "label": "NEUTRAL",
         "components": {
           "institutional_pressure": 100,
-          "fast_money_pressure": 47,
-          "position_momentum": 96,
+          "fast_money_pressure": 36,
+          "position_momentum": 0,
           "alignment": 20
         },
         "extremes": {
-          "asset_manager_percentile_3y": 89,
-          "leveraged_percentile_3y": 94
+          "asset_manager_percentile_3y": 80,
+          "leveraged_percentile_3y": 82
         }
       },
       "intraday": {
         "symbol": "QQQ",
         "label": "Nasdaq-100",
-        "as_of_utc": "2026-12-04T20:05:16Z",
-        "last_price": 654.18,
-        "day_change_pct": -2.67,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 654.41,
+        "day_change_pct": -2.64,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 657.9725,
-          "price_vs_vwap_pct": -0.58,
+          "vwap": 656.8406,
+          "price_vs_vwap_pct": -0.37,
           "opening_range_high": 663.9,
           "opening_range_low": 656.21,
           "opening_range_state": "Below OR Low",
-          "ema20": 656.209,
-          "ema50": 656.9367,
+          "ema20": 654.9324,
+          "ema50": 655.9837,
           "ema_stack": "Bear Stack",
           "pivot": 670.3333,
-          "price_vs_pivot_pct": -2.41,
+          "price_vs_pivot_pct": -2.38,
           "prior_day_high": 675.47,
           "prior_day_low": 663.42,
-          "price_vs_prior_high_pct": -3.15,
-          "price_vs_prior_low_pct": -1.39,
+          "price_vs_prior_high_pct": -3.12,
+          "price_vs_prior_low_pct": -1.36,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -3386,7 +3441,7 @@
             {
               "t": "2026-12-04T14:30:00Z",
               "p": 663.37,
-              "v": 5308829
+              "v": 5308819
             },
             {
               "t": "2026-12-04T14:35:00Z",
@@ -3396,7 +3451,7 @@
             {
               "t": "2026-12-04T14:40:00Z",
               "p": 660.7491,
-              "v": 876810
+              "v": 876695
             },
             {
               "t": "2026-12-04T14:45:00Z",
@@ -3446,17 +3501,17 @@
             {
               "t": "2026-12-04T15:30:00Z",
               "p": 654.73,
-              "v": 17071979
+              "v": 812322
             },
             {
               "t": "2026-12-04T15:35:00Z",
               "p": 655.8,
-              "v": 17471204
+              "v": 429534
             },
             {
               "t": "2026-12-04T15:40:00Z",
               "p": 656.66,
-              "v": 17735055
+              "v": 395047
             },
             {
               "t": "2026-12-04T15:45:00Z",
@@ -3476,7 +3531,7 @@
             {
               "t": "2026-12-04T16:00:00Z",
               "p": 655.46,
-              "v": 342340
+              "v": 342295
             },
             {
               "t": "2026-12-04T16:05:00Z",
@@ -3491,7 +3546,7 @@
             {
               "t": "2026-12-04T16:15:00Z",
               "p": 657.568,
-              "v": 20417617
+              "v": 536599
             },
             {
               "t": "2026-12-04T16:20:00Z",
@@ -3501,7 +3556,7 @@
             {
               "t": "2026-12-04T16:25:00Z",
               "p": 658.4325,
-              "v": 42518377
+              "v": 521812
             },
             {
               "t": "2026-12-04T16:30:00Z",
@@ -3511,32 +3566,32 @@
             {
               "t": "2026-12-04T16:35:00Z",
               "p": 658.9199,
-              "v": 22481961
+              "v": 462909
             },
             {
               "t": "2026-12-04T16:40:00Z",
               "p": 657.58,
-              "v": 22552814
+              "v": 250658
             },
             {
               "t": "2026-12-04T16:45:00Z",
               "p": 658.622,
-              "v": 22945974
+              "v": 328261
             },
             {
               "t": "2026-12-04T16:50:00Z",
               "p": 659.24,
-              "v": 46042175
+              "v": 260304
             },
             {
               "t": "2026-12-04T16:55:00Z",
               "p": 659.55,
-              "v": 47158412
+              "v": 462255
             },
             {
               "t": "2026-12-04T17:00:00Z",
               "p": 659.135,
-              "v": 375348
+              "v": 375261
             },
             {
               "t": "2026-12-04T17:05:00Z",
@@ -3551,7 +3606,7 @@
             {
               "t": "2026-12-04T17:15:00Z",
               "p": 657.99,
-              "v": 230295
+              "v": 230163
             },
             {
               "t": "2026-12-04T17:20:00Z",
@@ -3566,7 +3621,7 @@
             {
               "t": "2026-12-04T17:30:00Z",
               "p": 657.3,
-              "v": 241354
+              "v": 241187
             },
             {
               "t": "2026-12-04T17:35:00Z",
@@ -3586,12 +3641,12 @@
             {
               "t": "2026-12-04T17:50:00Z",
               "p": 656.1159,
-              "v": 26984968
+              "v": 232616
             },
             {
               "t": "2026-12-04T17:55:00Z",
               "p": 655.28,
-              "v": 440393
+              "v": 440352
             },
             {
               "t": "2026-12-04T18:00:00Z",
@@ -3606,12 +3661,12 @@
             {
               "t": "2026-12-04T18:10:00Z",
               "p": 654.89,
-              "v": 284378
+              "v": 284358
             },
             {
               "t": "2026-12-04T18:15:00Z",
               "p": 654.71,
-              "v": 339455
+              "v": 339395
             },
             {
               "t": "2026-12-04T18:20:00Z",
@@ -3641,7 +3696,7 @@
             {
               "t": "2026-12-04T18:45:00Z",
               "p": 656.44,
-              "v": 193761
+              "v": 193737
             },
             {
               "t": "2026-12-04T18:50:00Z",
@@ -3661,12 +3716,12 @@
             {
               "t": "2026-12-04T19:05:00Z",
               "p": 656.605,
-              "v": 273396
+              "v": 273291
             },
             {
               "t": "2026-12-04T19:10:00Z",
               "p": 657.71,
-              "v": 421050
+              "v": 420825
             },
             {
               "t": "2026-12-04T19:15:00Z",
@@ -3701,7 +3756,7 @@
             {
               "t": "2026-12-04T19:45:00Z",
               "p": 656.64,
-              "v": 233297
+              "v": 233269
             },
             {
               "t": "2026-12-04T19:50:00Z",
@@ -3711,7 +3766,7 @@
             {
               "t": "2026-12-04T19:55:00Z",
               "p": 655.54,
-              "v": 407428
+              "v": 407228
             },
             {
               "t": "2026-12-04T20:00:00Z",
@@ -3719,8 +3774,63 @@
               "v": 601438
             },
             {
-              "t": "2026-12-04T20:05:16Z",
-              "p": 654.18,
+              "t": "2026-12-04T20:05:00Z",
+              "p": 654.668,
+              "v": 804103
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 654.6,
+              "v": 371076
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 654.865,
+              "v": 369322
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 652.66,
+              "v": 1579423
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 652.9,
+              "v": 1326836
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 653.99,
+              "v": 658129
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 654.52,
+              "v": 627103
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 654.11,
+              "v": 736227
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 654.8,
+              "v": 848951
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 654.74,
+              "v": 1157976
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 654.55,
+              "v": 3340161
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 654.41,
               "v": 0
             }
           ],
@@ -4119,17 +4229,17 @@
         }
       },
       "confluence": {
-        "score": 41,
-        "label": "NEUTRAL",
-        "cot_score": 74,
+        "score": 29,
+        "label": "BEARISH",
+        "cot_score": 52,
         "technical_score": 0,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias neutral: balance around 657.97, wait for range break.",
+        "headline": "Bias bearish: favor failed bounces below 656.84.",
         "bullets": [
-          "Respect OR boundaries 656.21-663.90.",
-          "Take quicker profits in choppy structure.",
-          "Switch directional only after clean acceptance outside range."
+          "Short bias below VWAP 656.84.",
+          "Acceleration setup under OR low 656.21.",
+          "If price reclaims and holds above VWAP, stand down."
         ]
       }
     },
@@ -4139,23 +4249,17 @@
       "symbol": "SPY",
       "contract_code": "13874+",
       "market_name": "S&P 500 Consolidated - CHICAGO MERCANTILE EXCHANGE",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": 918803,
-        "leveraged_net": -216622,
-        "open_interest": 2213110,
-        "asset_mgr_change": 21255,
-        "leveraged_change": 8652,
-        "open_interest_change": 83306
+        "asset_mgr_net": 933431,
+        "leveraged_net": -232337,
+        "open_interest": 2130421,
+        "asset_mgr_change": 14628,
+        "leveraged_change": -15715,
+        "open_interest_change": -82689
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": 92749,
-          "leveraged_net": -86273,
-          "open_interest": 457538
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": 97631,
@@ -5397,45 +5501,51 @@
           "asset_mgr_net": 918803,
           "leveraged_net": -216622,
           "open_interest": 2213110
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 933431,
+          "leveraged_net": -232337,
+          "open_interest": 2130421
         }
       ],
       "cot_bias": {
-        "score": 61,
-        "label": "BULLISH",
+        "score": 56,
+        "label": "NEUTRAL",
         "components": {
           "institutional_pressure": 100,
-          "fast_money_pressure": 19,
-          "position_momentum": 67,
+          "fast_money_pressure": 16,
+          "position_momentum": 49,
           "alignment": 20
         },
         "extremes": {
-          "asset_manager_percentile_3y": 40,
-          "leveraged_percentile_3y": 96
+          "asset_manager_percentile_3y": 49,
+          "leveraged_percentile_3y": 94
         }
       },
       "intraday": {
         "symbol": "SPY",
         "label": "S&P 500",
-        "as_of_utc": "2026-12-04T20:05:17Z",
-        "last_price": 727.405,
-        "day_change_pct": -1.59,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 728.08,
+        "day_change_pct": -1.5,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 730.7025,
-          "price_vs_vwap_pct": -0.45,
+          "vwap": 729.7699,
+          "price_vs_vwap_pct": -0.23,
           "opening_range_high": 736.2,
           "opening_range_low": 730.47,
           "opening_range_state": "Below OR Low",
-          "ema20": 728.9206,
-          "ema50": 729.8639,
+          "ema20": 728.1307,
+          "ema50": 729.0769,
           "ema_stack": "Bear Stack",
           "pivot": 737.5817,
-          "price_vs_pivot_pct": -1.38,
+          "price_vs_pivot_pct": -1.29,
           "prior_day_high": 740.735,
           "prior_day_low": 732.98,
-          "price_vs_prior_high_pct": -1.8,
-          "price_vs_prior_low_pct": -0.76,
+          "price_vs_prior_high_pct": -1.71,
+          "price_vs_prior_low_pct": -0.67,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -5458,7 +5568,7 @@
             {
               "t": "2026-12-04T14:45:00Z",
               "p": 730.7463,
-              "v": 1085749
+              "v": 1085725
             },
             {
               "t": "2026-12-04T14:50:00Z",
@@ -5468,7 +5578,7 @@
             {
               "t": "2026-12-04T14:55:00Z",
               "p": 732.3699,
-              "v": 524844
+              "v": 524790
             },
             {
               "t": "2026-12-04T15:00:00Z",
@@ -5483,12 +5593,12 @@
             {
               "t": "2026-12-04T15:10:00Z",
               "p": 730.7002,
-              "v": 768376
+              "v": 768280
             },
             {
               "t": "2026-12-04T15:15:00Z",
               "p": 731.315,
-              "v": 11262433
+              "v": 874310
             },
             {
               "t": "2026-12-04T15:20:00Z",
@@ -5498,12 +5608,12 @@
             {
               "t": "2026-12-04T15:25:00Z",
               "p": 730.07,
-              "v": 12391734
+              "v": 372489
             },
             {
               "t": "2026-12-04T15:30:00Z",
               "p": 729.74,
-              "v": 14318167
+              "v": 2022929
             },
             {
               "t": "2026-12-04T15:35:00Z",
@@ -5533,17 +5643,17 @@
             {
               "t": "2026-12-04T16:00:00Z",
               "p": 730.12,
-              "v": 336732
+              "v": 336730
             },
             {
               "t": "2026-12-04T16:05:00Z",
               "p": 730.38,
-              "v": 371999
+              "v": 371997
             },
             {
               "t": "2026-12-04T16:10:00Z",
               "p": 730.99,
-              "v": 447156
+              "v": 447082
             },
             {
               "t": "2026-12-04T16:15:00Z",
@@ -5558,7 +5668,7 @@
             {
               "t": "2026-12-04T16:25:00Z",
               "p": 731.4,
-              "v": 18566992
+              "v": 308310
             },
             {
               "t": "2026-12-04T16:30:00Z",
@@ -5568,7 +5678,7 @@
             {
               "t": "2026-12-04T16:35:00Z",
               "p": 731.8,
-              "v": 18984446
+              "v": 278634
             },
             {
               "t": "2026-12-04T16:40:00Z",
@@ -5598,7 +5708,7 @@
             {
               "t": "2026-12-04T17:05:00Z",
               "p": 731.36,
-              "v": 185164
+              "v": 185163
             },
             {
               "t": "2026-12-04T17:10:00Z",
@@ -5613,7 +5723,7 @@
             {
               "t": "2026-12-04T17:20:00Z",
               "p": 731.36,
-              "v": 217223
+              "v": 217182
             },
             {
               "t": "2026-12-04T17:25:00Z",
@@ -5623,17 +5733,17 @@
             {
               "t": "2026-12-04T17:30:00Z",
               "p": 730.38,
-              "v": 271111
+              "v": 271070
             },
             {
               "t": "2026-12-04T17:35:00Z",
               "p": 729.11,
-              "v": 451678
+              "v": 451646
             },
             {
               "t": "2026-12-04T17:40:00Z",
               "p": 729.825,
-              "v": 467557
+              "v": 467488
             },
             {
               "t": "2026-12-04T17:45:00Z",
@@ -5643,7 +5753,7 @@
             {
               "t": "2026-12-04T17:50:00Z",
               "p": 729.64,
-              "v": 23064691
+              "v": 349358
             },
             {
               "t": "2026-12-04T17:55:00Z",
@@ -5668,12 +5778,12 @@
             {
               "t": "2026-12-04T18:15:00Z",
               "p": 728.11,
-              "v": 514851
+              "v": 514731
             },
             {
               "t": "2026-12-04T18:20:00Z",
               "p": 729.023,
-              "v": 363644
+              "v": 363420
             },
             {
               "t": "2026-12-04T18:25:00Z",
@@ -5698,7 +5808,7 @@
             {
               "t": "2026-12-04T18:45:00Z",
               "p": 729.07,
-              "v": 205813
+              "v": 0
             },
             {
               "t": "2026-12-04T18:50:00Z",
@@ -5708,7 +5818,7 @@
             {
               "t": "2026-12-04T18:55:00Z",
               "p": 728.52,
-              "v": 420165
+              "v": 420136
             },
             {
               "t": "2026-12-04T19:00:00Z",
@@ -5718,12 +5828,12 @@
             {
               "t": "2026-12-04T19:05:00Z",
               "p": 729.205,
-              "v": 262237
+              "v": 262225
             },
             {
               "t": "2026-12-04T19:10:00Z",
               "p": 729.8313,
-              "v": 409960
+              "v": 409940
             },
             {
               "t": "2026-12-04T19:15:00Z",
@@ -5748,7 +5858,7 @@
             {
               "t": "2026-12-04T19:35:00Z",
               "p": 729.945,
-              "v": 223460
+              "v": 223454
             },
             {
               "t": "2026-12-04T19:40:00Z",
@@ -5762,22 +5872,77 @@
             },
             {
               "t": "2026-12-04T19:50:00Z",
-              "p": 729.16,
-              "v": 395970
+              "p": 729.17,
+              "v": 533846
             },
             {
               "t": "2026-12-04T19:55:00Z",
               "p": 728.46,
-              "v": 589503
+              "v": 589369
             },
             {
               "t": "2026-12-04T20:00:00Z",
-              "p": 727.46,
-              "v": 774641
+              "p": 727.44,
+              "v": 774621
             },
             {
-              "t": "2026-12-04T20:05:17Z",
-              "p": 727.405,
+              "t": "2026-12-04T20:05:00Z",
+              "p": 727.65,
+              "v": 636280
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 727.44,
+              "v": 547096
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 727.634,
+              "v": 529353
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 726.11,
+              "v": 2178503
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 726.35,
+              "v": 1501657
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 727.265,
+              "v": 1029184
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 727.87,
+              "v": 1201662
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 727.8,
+              "v": 1546431
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 728.29,
+              "v": 1060619
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 728.34,
+              "v": 1826181
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 728.16,
+              "v": 3339774
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 728.08,
               "v": 0
             }
           ],
@@ -6176,15 +6341,15 @@
         }
       },
       "confluence": {
-        "score": 34,
+        "score": 31,
         "label": "BEARISH",
-        "cot_score": 61,
+        "cot_score": 56,
         "technical_score": 0,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bearish: favor failed bounces below 730.70.",
+        "headline": "Bias bearish: favor failed bounces below 729.77.",
         "bullets": [
-          "Short bias below VWAP 730.70.",
+          "Short bias below VWAP 729.77.",
           "Acceleration setup under OR low 730.47.",
           "If price reclaims and holds above VWAP, stand down."
         ]
@@ -6196,23 +6361,17 @@
       "symbol": "DX-Y.NYB",
       "contract_code": "098662",
       "market_name": "USD INDEX - ICE FUTURES U.S.",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": 18381,
-        "leveraged_net": -565,
-        "open_interest": 53875,
-        "asset_mgr_change": -447,
-        "leveraged_change": 686,
-        "open_interest_change": -1900
+        "asset_mgr_net": 19554,
+        "leveraged_net": -1546,
+        "open_interest": 52686,
+        "asset_mgr_change": 1173,
+        "leveraged_change": -981,
+        "open_interest_change": -1189
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": 18477,
-          "leveraged_net": 3474,
-          "open_interest": 45115
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": 17829,
@@ -7454,45 +7613,51 @@
           "asset_mgr_net": 18381,
           "leveraged_net": -565,
           "open_interest": 53875
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 19554,
+          "leveraged_net": -1546,
+          "open_interest": 52686
         }
       ],
       "cot_bias": {
-        "score": 66,
+        "score": 64,
         "label": "BULLISH",
         "components": {
           "institutional_pressure": 100,
-          "fast_money_pressure": 47,
-          "position_momentum": 56,
+          "fast_money_pressure": 41,
+          "position_momentum": 55,
           "alignment": 20
         },
         "extremes": {
-          "asset_manager_percentile_3y": 92,
-          "leveraged_percentile_3y": 55
+          "asset_manager_percentile_3y": 95,
+          "leveraged_percentile_3y": 53
         }
       },
       "intraday": {
         "symbol": "DX-Y.NYB",
         "label": "U.S. Dollar Index",
-        "as_of_utc": "2026-12-04T19:55:16Z",
-        "last_price": 104.902,
-        "day_change_pct": -0.13,
-        "pulse_score": 66,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 104.923,
+        "day_change_pct": 0.02,
+        "pulse_score": 82,
         "pulse_label": "BULLISH",
         "metrics": {
-          "vwap": 104.8731,
-          "price_vs_vwap_pct": 0.03,
+          "vwap": 104.878,
+          "price_vs_vwap_pct": 0.04,
           "opening_range_high": 104.976,
           "opening_range_low": 104.835,
           "opening_range_state": "Inside OR",
-          "ema20": 104.9019,
-          "ema50": 104.8936,
+          "ema20": 104.9042,
+          "ema50": 104.8977,
           "ema_stack": "Bull Stack",
           "pivot": 105.028,
-          "price_vs_pivot_pct": -0.12,
+          "price_vs_pivot_pct": -0.1,
           "prior_day_high": 105.101,
           "prior_day_low": 104.923,
-          "price_vs_prior_high_pct": -0.19,
-          "price_vs_prior_low_pct": -0.02,
+          "price_vs_prior_high_pct": -0.17,
+          "price_vs_prior_low_pct": 0.0,
           "session_structure": "Rotation Around VWAP"
         },
         "spark": {
@@ -7823,8 +7988,73 @@
               "v": 0
             },
             {
-              "t": "2026-12-04T19:55:16Z",
-              "p": 104.902,
+              "t": "2026-12-04T19:55:00Z",
+              "p": 104.898,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:00:00Z",
+              "p": 104.898,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 104.903,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 104.909,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 104.905,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 104.89,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 104.895,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 104.899,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 104.9,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 104.915,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 104.885,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 104.903,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 104.919,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 104.923,
               "v": 0
             }
           ],
@@ -8228,15 +8458,15 @@
         }
       },
       "confluence": {
-        "score": 66,
+        "score": 72,
         "label": "BULLISH",
-        "cot_score": 66,
-        "technical_score": 66,
+        "cot_score": 64,
+        "technical_score": 82,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bullish: expect dips bought while price holds above 104.87.",
+        "headline": "Bias bullish: expect dips bought while price holds above 104.88.",
         "bullets": [
-          "Long bias above VWAP 104.87.",
+          "Long bias above VWAP 104.88.",
           "Momentum confirmation on breaks through OR high 104.98.",
           "If structure rotates below VWAP, reduce long aggression."
         ]
@@ -8248,23 +8478,17 @@
       "symbol": "^RUT",
       "contract_code": "239742",
       "market_name": "RUSSELL E-MINI - CHICAGO MERCANTILE EXCHANGE",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": 19996,
-        "leveraged_net": -8539,
-        "open_interest": 466294,
-        "asset_mgr_change": -10675,
-        "leveraged_change": 33814,
-        "open_interest_change": 6564
+        "asset_mgr_net": 15536,
+        "leveraged_net": -31168,
+        "open_interest": 452051,
+        "asset_mgr_change": -4460,
+        "leveraged_change": -22629,
+        "open_interest_change": -14243
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": -8274,
-          "leveraged_net": -52465,
-          "open_interest": 482440
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": -8724,
@@ -9506,45 +9730,51 @@
           "asset_mgr_net": 19996,
           "leveraged_net": -8539,
           "open_interest": 466294
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 15536,
+          "leveraged_net": -31168,
+          "open_interest": 452051
         }
       ],
       "cot_bias": {
-        "score": 59,
-        "label": "NEUTRAL",
+        "score": 33,
+        "label": "BEARISH",
         "components": {
-          "institutional_pressure": 63,
-          "fast_money_pressure": 44,
-          "position_momentum": 100,
+          "institutional_pressure": 61,
+          "fast_money_pressure": 28,
+          "position_momentum": 0,
           "alignment": 20
         },
         "extremes": {
-          "asset_manager_percentile_3y": 29,
-          "leveraged_percentile_3y": 98
+          "asset_manager_percentile_3y": 19,
+          "leveraged_percentile_3y": 81
         }
       },
       "intraday": {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "as_of_utc": "2026-12-04T19:50:15Z",
-        "last_price": 2772.1572,
-        "day_change_pct": -0.24,
-        "pulse_score": 0,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 2772.9048,
+        "day_change_pct": -0.21,
+        "pulse_score": 18,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 2780.6478,
-          "price_vs_vwap_pct": -0.31,
+          "vwap": 2778.9383,
+          "price_vs_vwap_pct": -0.22,
           "opening_range_high": 2791.5984,
           "opening_range_low": 2780.6323,
           "opening_range_state": "Below OR Low",
-          "ema20": 2775.789,
-          "ema50": 2779.2886,
-          "ema_stack": "Bear Stack",
+          "ema20": 2772.7544,
+          "ema50": 2775.8676,
+          "ema_stack": "Mixed Stack",
           "pivot": 2770.0457,
-          "price_vs_pivot_pct": 0.08,
+          "price_vs_pivot_pct": 0.1,
           "prior_day_high": 2781.127,
           "prior_day_low": 2750.1077,
-          "price_vs_prior_high_pct": -0.32,
-          "price_vs_prior_low_pct": 0.8,
+          "price_vs_prior_high_pct": -0.3,
+          "price_vs_prior_low_pct": 0.83,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -9870,8 +10100,78 @@
               "v": 0
             },
             {
-              "t": "2026-12-04T19:50:15Z",
-              "p": 2772.1572,
+              "t": "2026-12-04T19:50:00Z",
+              "p": 2771.9514,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T19:55:00Z",
+              "p": 2770.4307,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:00:00Z",
+              "p": 2768.0513,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 2768.7939,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 2769.6763,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 2769.938,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 2767.198,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 2768.0044,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 2769.53,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 2773.1975,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 2773.4907,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 2776.4395,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 2774.3276,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 2772.24,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 2772.9048,
               "v": 0
             }
           ],
@@ -10270,15 +10570,15 @@
         }
       },
       "confluence": {
-        "score": 32,
+        "score": 26,
         "label": "BEARISH",
-        "cot_score": 59,
-        "technical_score": 0,
+        "cot_score": 33,
+        "technical_score": 18,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bearish: favor failed bounces below 2780.65.",
+        "headline": "Bias bearish: favor failed bounces below 2778.94.",
         "bullets": [
-          "Short bias below VWAP 2780.65.",
+          "Short bias below VWAP 2778.94.",
           "Acceleration setup under OR low 2780.63.",
           "If price reclaims and holds above VWAP, stand down."
         ]
@@ -10290,23 +10590,17 @@
       "symbol": "^VIX",
       "contract_code": "1170E1",
       "market_name": "VIX FUTURES - CBOE FUTURES EXCHANGE",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": 46455,
-        "leveraged_net": -54477,
-        "open_interest": 357608,
-        "asset_mgr_change": 35400,
-        "leveraged_change": 18439,
-        "open_interest_change": -39914
+        "asset_mgr_net": 56238,
+        "leveraged_net": -35622,
+        "open_interest": 318554,
+        "asset_mgr_change": 9783,
+        "leveraged_change": 18855,
+        "open_interest_change": -39054
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": 19317,
-          "leveraged_net": -33467,
-          "open_interest": 334630
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": 14058,
@@ -11548,46 +11842,52 @@
           "asset_mgr_net": 46455,
           "leveraged_net": -54477,
           "open_interest": 357608
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 56238,
+          "leveraged_net": -35622,
+          "open_interest": 318554
         }
       ],
       "cot_bias": {
-        "score": 59,
-        "label": "NEUTRAL",
+        "score": 66,
+        "label": "BULLISH",
         "components": {
-          "institutional_pressure": 91,
-          "fast_money_pressure": 2,
+          "institutional_pressure": 100,
+          "fast_money_pressure": 15,
           "position_momentum": 100,
           "alignment": 20
         },
         "extremes": {
           "asset_manager_percentile_3y": 100,
-          "leveraged_percentile_3y": 18
+          "leveraged_percentile_3y": 37
         }
       },
       "intraday": {
         "symbol": "^VIX",
         "label": "VIX Futures",
-        "as_of_utc": "2026-12-04T19:50:16Z",
-        "last_price": 20.51,
-        "day_change_pct": 11.11,
-        "pulse_score": 34,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-04T21:15:00Z",
+        "last_price": 21.67,
+        "day_change_pct": 17.39,
+        "pulse_score": 100,
+        "pulse_label": "BULLISH",
         "metrics": {
-          "vwap": 20.6151,
-          "price_vs_vwap_pct": -0.51,
+          "vwap": 20.8721,
+          "price_vs_vwap_pct": 3.82,
           "opening_range_high": 21.48,
           "opening_range_low": 20.51,
-          "opening_range_state": "Inside OR",
-          "ema20": 20.5348,
-          "ema50": 20.6955,
-          "ema_stack": "Bear Stack",
+          "opening_range_state": "Above OR High",
+          "ema20": 21.5062,
+          "ema50": 21.1906,
+          "ema_stack": "Bull Stack",
           "pivot": 18.7133,
-          "price_vs_pivot_pct": 9.6,
+          "price_vs_pivot_pct": 15.8,
           "prior_day_high": 19.63,
           "prior_day_low": 18.06,
-          "price_vs_prior_high_pct": 4.48,
-          "price_vs_prior_low_pct": 13.57,
-          "session_structure": "Trend Continuation"
+          "price_vs_prior_high_pct": 10.39,
+          "price_vs_prior_low_pct": 19.99,
+          "session_structure": "AM Range Breakout Up"
         },
         "spark": {
           "today": [
@@ -11852,8 +12152,93 @@
               "v": 0
             },
             {
-              "t": "2026-12-04T19:50:16Z",
-              "p": 20.51,
+              "t": "2026-12-04T19:50:00Z",
+              "p": 20.36,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T19:55:00Z",
+              "p": 20.59,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:00:00Z",
+              "p": 21.55,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 21.55,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 21.52,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 21.51,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 22.07,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 22.27,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 21.92,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 21.68,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 21.77,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 21.75,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 21.72,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 21.77,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 21.78,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:05:00Z",
+              "p": 21.83,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:10:00Z",
+              "p": 21.65,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:15:00Z",
+              "p": 21.67,
               "v": 0
             }
           ],
@@ -12207,17 +12592,17 @@
         }
       },
       "confluence": {
-        "score": 48,
-        "label": "NEUTRAL",
-        "cot_score": 59,
-        "technical_score": 34,
+        "score": 81,
+        "label": "BULLISH",
+        "cot_score": 66,
+        "technical_score": 100,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias neutral: balance around 20.62, wait for range break.",
+        "headline": "Bias bullish: expect dips bought while price holds above 20.87.",
         "bullets": [
-          "Respect OR boundaries 20.51-21.48.",
-          "Take quicker profits in choppy structure.",
-          "Switch directional only after clean acceptance outside range."
+          "Long bias above VWAP 20.87.",
+          "Momentum confirmation on breaks through OR high 21.48.",
+          "If structure rotates below VWAP, reduce long aggression."
         ]
       }
     },
@@ -12227,23 +12612,17 @@
       "symbol": "6E=F",
       "contract_code": "099741",
       "market_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": 150562,
-        "leveraged_net": -56223,
-        "open_interest": 926089,
-        "asset_mgr_change": 3328,
-        "leveraged_change": 20364,
-        "open_interest_change": 60057
+        "asset_mgr_net": 188237,
+        "leveraged_net": -62701,
+        "open_interest": 914133,
+        "asset_mgr_change": 37675,
+        "leveraged_change": -6478,
+        "open_interest_change": -11956
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": 316036,
-          "leveraged_net": -4907,
-          "open_interest": 711537
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": 350523,
@@ -13485,30 +13864,36 @@
           "asset_mgr_net": 150562,
           "leveraged_net": -56223,
           "open_interest": 926089
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 188237,
+          "leveraged_net": -62701,
+          "open_interest": 914133
         }
       ],
       "cot_bias": {
-        "score": 67,
+        "score": 69,
         "label": "BULLISH",
         "components": {
           "institutional_pressure": 100,
-          "fast_money_pressure": 31,
-          "position_momentum": 82,
+          "fast_money_pressure": 29,
+          "position_momentum": 93,
           "alignment": 20
         },
         "extremes": {
-          "asset_manager_percentile_3y": 3,
-          "leveraged_percentile_3y": 7
+          "asset_manager_percentile_3y": 13,
+          "leveraged_percentile_3y": 5
         }
       },
       "intraday": {
         "symbol": "6E=F",
         "label": "EUR/USD Futures",
-        "as_of_utc": "2026-12-04T19:55:04Z",
-        "last_price": 1.0834,
-        "day_change_pct": 0.12,
-        "pulse_score": 52,
-        "pulse_label": "NEUTRAL",
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 1.0833,
+        "day_change_pct": 0.11,
+        "pulse_score": 34,
+        "pulse_label": "BEARISH",
         "metrics": {
           "vwap": 1.0839,
           "price_vs_vwap_pct": -0.05,
@@ -13517,13 +13902,13 @@
           "opening_range_state": "Inside OR",
           "ema20": 1.0834,
           "ema50": 1.0835,
-          "ema_stack": "Mixed Stack",
+          "ema_stack": "Bear Stack",
           "pivot": 1.0822,
-          "price_vs_pivot_pct": 0.11,
+          "price_vs_pivot_pct": 0.1,
           "prior_day_high": 1.0835,
           "prior_day_low": 1.0811,
-          "price_vs_prior_high_pct": -0.01,
-          "price_vs_prior_low_pct": 0.21,
+          "price_vs_prior_high_pct": -0.02,
+          "price_vs_prior_low_pct": 0.2,
           "session_structure": "Rotation Around VWAP"
         },
         "spark": {
@@ -13855,13 +14240,73 @@
             },
             {
               "t": "2026-12-04T19:55:00Z",
-              "p": 1.0834,
-              "v": 0
+              "p": 1.0835,
+              "v": 3097
             },
             {
-              "t": "2026-12-04T19:55:04Z",
+              "t": "2026-12-04T20:00:00Z",
               "p": 1.0834,
-              "v": 0
+              "v": 1087
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 1.0834,
+              "v": 898
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 1.0833,
+              "v": 329
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 1.0834,
+              "v": 184
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 1.0835,
+              "v": 539
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 1.0835,
+              "v": 783
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 1.0835,
+              "v": 291
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 1.0834,
+              "v": 122
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 1.0833,
+              "v": 1125
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 1.0836,
+              "v": 1081
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 1.0834,
+              "v": 365
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 1.0833,
+              "v": 570
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 1.0833,
+              "v": 1122
             }
           ],
           "yesterday": [
@@ -14264,17 +14709,17 @@
         }
       },
       "confluence": {
-        "score": 60,
-        "label": "BULLISH",
-        "cot_score": 67,
-        "technical_score": 52,
+        "score": 53,
+        "label": "NEUTRAL",
+        "cot_score": 69,
+        "technical_score": 34,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bullish: expect dips bought while price holds above 1.08.",
+        "headline": "Bias neutral: balance around 1.08, wait for range break.",
         "bullets": [
-          "Long bias above VWAP 1.08.",
-          "Momentum confirmation on breaks through OR high 1.08.",
-          "If structure rotates below VWAP, reduce long aggression."
+          "Respect OR boundaries 1.08-1.08.",
+          "Take quicker profits in choppy structure.",
+          "Switch directional only after clean acceptance outside range."
         ]
       }
     },
@@ -14284,23 +14729,17 @@
       "symbol": "ZN=F",
       "contract_code": "043602",
       "market_name": "UST 10Y NOTE - CHICAGO BOARD OF TRADE",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": 3333092,
-        "leveraged_net": -2566916,
-        "open_interest": 6595402,
-        "asset_mgr_change": 62258,
-        "leveraged_change": -84473,
-        "open_interest_change": 347972
+        "asset_mgr_net": 3246975,
+        "leveraged_net": -2468464,
+        "open_interest": 6256437,
+        "asset_mgr_change": -86117,
+        "leveraged_change": 98452,
+        "open_interest_change": -338965
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": 1152059,
-          "leveraged_net": -764934,
-          "open_interest": 3775431
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": 1092064,
@@ -15542,45 +15981,51 @@
           "asset_mgr_net": 3333092,
           "leveraged_net": -2566916,
           "open_interest": 6595402
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 3246975,
+          "leveraged_net": -2468464,
+          "open_interest": 6256437
         }
       ],
       "cot_bias": {
-        "score": 51,
+        "score": 52,
         "label": "NEUTRAL",
         "components": {
           "institutional_pressure": 100,
           "fast_money_pressure": 0,
-          "position_momentum": 46,
+          "position_momentum": 52,
           "alignment": 20
         },
         "extremes": {
-          "asset_manager_percentile_3y": 100,
-          "leveraged_percentile_3y": 1
+          "asset_manager_percentile_3y": 99,
+          "leveraged_percentile_3y": 3
         }
       },
       "intraday": {
         "symbol": "ZN=F",
         "label": "10-Year U.S. Treasury Notes",
-        "as_of_utc": "2026-12-04T19:55:18Z",
-        "last_price": 105.875,
-        "day_change_pct": 0.36,
-        "pulse_score": 34,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 105.9219,
+        "day_change_pct": 0.4,
+        "pulse_score": 70,
+        "pulse_label": "BULLISH",
         "metrics": {
-          "vwap": 105.9601,
-          "price_vs_vwap_pct": -0.08,
+          "vwap": 105.9513,
+          "price_vs_vwap_pct": -0.03,
           "opening_range_high": 106.0469,
           "opening_range_low": 105.7344,
           "opening_range_state": "Inside OR",
-          "ema20": 105.8865,
-          "ema50": 105.9054,
-          "ema_stack": "Bear Stack",
+          "ema20": 105.9211,
+          "ema50": 105.9186,
+          "ema_stack": "Bull Stack",
           "pivot": 105.4896,
-          "price_vs_pivot_pct": 0.37,
+          "price_vs_pivot_pct": 0.41,
           "prior_day_high": 105.6875,
           "prior_day_low": 105.375,
-          "price_vs_prior_high_pct": 0.18,
-          "price_vs_prior_low_pct": 0.47,
+          "price_vs_prior_high_pct": 0.22,
+          "price_vs_prior_low_pct": 0.52,
           "session_structure": "Rotation Around VWAP"
         },
         "spark": {
@@ -15912,13 +16357,73 @@
             },
             {
               "t": "2026-12-04T19:55:00Z",
-              "p": 105.8594,
-              "v": 0
+              "p": 105.875,
+              "v": 86662
             },
             {
-              "t": "2026-12-04T19:55:18Z",
-              "p": 105.875,
-              "v": 0
+              "t": "2026-12-04T20:00:00Z",
+              "p": 105.9219,
+              "v": 26772
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 105.9531,
+              "v": 22915
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 105.9375,
+              "v": 20421
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 105.9375,
+              "v": 5097
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 105.9844,
+              "v": 45642
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 105.9688,
+              "v": 21842
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 105.9219,
+              "v": 8420
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 105.9219,
+              "v": 5415
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 105.9219,
+              "v": 13160
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 105.9375,
+              "v": 3868
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 105.9219,
+              "v": 7354
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 105.9219,
+              "v": 32817
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 105.9219,
+              "v": 8538
             }
           ],
           "yesterday": [
@@ -16321,17 +16826,17 @@
         }
       },
       "confluence": {
-        "score": 43,
-        "label": "NEUTRAL",
-        "cot_score": 51,
-        "technical_score": 34,
+        "score": 60,
+        "label": "BULLISH",
+        "cot_score": 52,
+        "technical_score": 70,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias neutral: balance around 105.96, wait for range break.",
+        "headline": "Bias bullish: expect dips bought while price holds above 105.95.",
         "bullets": [
-          "Respect OR boundaries 105.73-106.05.",
-          "Take quicker profits in choppy structure.",
-          "Switch directional only after clean acceptance outside range."
+          "Long bias above VWAP 105.95.",
+          "Momentum confirmation on breaks through OR high 106.05.",
+          "If structure rotates below VWAP, reduce long aggression."
         ]
       }
     },
@@ -16341,23 +16846,17 @@
       "symbol": "ZT=F",
       "contract_code": "042601",
       "market_name": "UST 2Y NOTE - CHICAGO BOARD OF TRADE",
-      "latest_report_date": "2026-11-24",
+      "latest_report_date": "2026-12-01",
       "latest": {
-        "asset_mgr_net": 1626939,
-        "leveraged_net": -1144896,
-        "open_interest": 4184219,
-        "asset_mgr_change": -29052,
-        "leveraged_change": 143999,
-        "open_interest_change": -283605
+        "asset_mgr_net": 1619276,
+        "leveraged_net": -1174419,
+        "open_interest": 4014936,
+        "asset_mgr_change": -7663,
+        "leveraged_change": -29523,
+        "open_interest_change": -169283
       },
-      "previous_report_date": "2026-11-17",
+      "previous_report_date": "2026-11-24",
       "history": [
-        {
-          "report_date": "2022-12-06",
-          "asset_mgr_net": 880689,
-          "leveraged_net": -745093,
-          "open_interest": 2109988
-        },
         {
           "report_date": "2022-12-13",
           "asset_mgr_net": 913017,
@@ -17599,45 +18098,51 @@
           "asset_mgr_net": 1626939,
           "leveraged_net": -1144896,
           "open_interest": 4184219
+        },
+        {
+          "report_date": "2026-12-01",
+          "asset_mgr_net": 1619276,
+          "leveraged_net": -1174419,
+          "open_interest": 4014936
         }
       ],
       "cot_bias": {
-        "score": 59,
+        "score": 50,
         "label": "NEUTRAL",
         "components": {
           "institutional_pressure": 100,
           "fast_money_pressure": 0,
-          "position_momentum": 84,
+          "position_momentum": 38,
           "alignment": 20
         },
         "extremes": {
-          "asset_manager_percentile_3y": 17,
-          "leveraged_percentile_3y": 100
+          "asset_manager_percentile_3y": 15,
+          "leveraged_percentile_3y": 99
         }
       },
       "intraday": {
         "symbol": "ZT=F",
         "label": "2-Year U.S. Treasury Notes",
-        "as_of_utc": "2026-12-04T19:55:18Z",
-        "last_price": 101.8008,
-        "day_change_pct": 0.11,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 101.8125,
+        "day_change_pct": 0.12,
         "pulse_score": 34,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 101.8341,
-          "price_vs_vwap_pct": -0.03,
+          "vwap": 101.8305,
+          "price_vs_vwap_pct": -0.02,
           "opening_range_high": 101.8594,
           "opening_range_low": 101.7695,
           "opening_range_state": "Inside OR",
-          "ema20": 101.8119,
-          "ema50": 101.8173,
+          "ema20": 101.8166,
+          "ema50": 101.8185,
           "ema_stack": "Bear Stack",
           "pivot": 101.6836,
-          "price_vs_pivot_pct": 0.12,
+          "price_vs_pivot_pct": 0.13,
           "prior_day_high": 101.7383,
           "prior_day_low": 101.6523,
-          "price_vs_prior_high_pct": 0.06,
-          "price_vs_prior_low_pct": 0.15,
+          "price_vs_prior_high_pct": 0.07,
+          "price_vs_prior_low_pct": 0.16,
           "session_structure": "Rotation Around VWAP"
         },
         "spark": {
@@ -17969,13 +18474,73 @@
             },
             {
               "t": "2026-12-04T19:55:00Z",
-              "p": 101.8008,
-              "v": 0
+              "p": 101.8047,
+              "v": 18758
             },
             {
-              "t": "2026-12-04T19:55:18Z",
-              "p": 101.8008,
-              "v": 0
+              "t": "2026-12-04T20:00:00Z",
+              "p": 101.8203,
+              "v": 13056
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 101.8242,
+              "v": 6016
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 101.8203,
+              "v": 9895
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 101.8203,
+              "v": 965
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 101.8398,
+              "v": 12982
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 101.832,
+              "v": 8144
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 101.8242,
+              "v": 2216
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 101.8164,
+              "v": 3051
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 101.8086,
+              "v": 8511
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 101.8125,
+              "v": 2328
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 101.8125,
+              "v": 2589
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 101.8125,
+              "v": 11154
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 101.8125,
+              "v": 13878
             }
           ],
           "yesterday": [
@@ -18378,9 +18943,9 @@
         }
       },
       "confluence": {
-        "score": 48,
+        "score": 43,
         "label": "NEUTRAL",
-        "cot_score": 59,
+        "cot_score": 50,
         "technical_score": 34,
         "cot_weight": 55,
         "technical_weight": 45,
@@ -18445,35 +19010,35 @@
       "symbol": "DIA",
       "label": "Dow (DIA)",
       "market_key": "dow_jones",
-      "cot_score": 58,
-      "cot_label": "NEUTRAL",
+      "cot_score": 62,
+      "cot_label": "BULLISH",
       "pulse_score": 0,
       "pulse_label": "BEARISH",
-      "confluence_score": 32,
+      "confluence_score": 34,
       "confluence_label": "BEARISH",
       "intraday": {
         "symbol": "DIA",
         "label": "Dow Jones",
-        "as_of_utc": "2026-12-04T20:04:46Z",
-        "last_price": 507.6002,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 507.56,
         "day_change_pct": -0.81,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 511.1851,
-          "price_vs_vwap_pct": -0.7,
+          "vwap": 510.1322,
+          "price_vs_vwap_pct": -0.5,
           "opening_range_high": 513.65,
           "opening_range_low": 510.75,
           "opening_range_state": "Below OR Low",
-          "ema20": 508.7277,
-          "ema50": 509.6364,
+          "ema20": 507.985,
+          "ema50": 508.9036,
           "ema_stack": "Bear Stack",
           "pivot": 510.3217,
-          "price_vs_pivot_pct": -0.53,
+          "price_vs_pivot_pct": -0.54,
           "prior_day_high": 511.815,
           "prior_day_low": 507.51,
-          "price_vs_prior_high_pct": -0.82,
-          "price_vs_prior_low_pct": 0.02,
+          "price_vs_prior_high_pct": -0.83,
+          "price_vs_prior_low_pct": 0.01,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -18601,7 +19166,7 @@
             {
               "t": "2026-12-04T16:30:00Z",
               "p": 510.75,
-              "v": 13729
+              "v": 13679
             },
             {
               "t": "2026-12-04T16:35:00Z",
@@ -18756,7 +19321,7 @@
             {
               "t": "2026-12-04T19:05:00Z",
               "p": 509.0704,
-              "v": 5349
+              "v": 5309
             },
             {
               "t": "2026-12-04T19:10:00Z",
@@ -18801,21 +19366,76 @@
             {
               "t": "2026-12-04T19:50:00Z",
               "p": 508.835,
-              "v": 5620
+              "v": 7478
             },
             {
               "t": "2026-12-04T19:55:00Z",
-              "p": 508.18,
-              "v": 30594
+              "p": 508.25,
+              "v": 30652
             },
             {
               "t": "2026-12-04T20:00:00Z",
-              "p": 507.5,
-              "v": 12973
+              "p": 507.6002,
+              "v": 15441
             },
             {
-              "t": "2026-12-04T20:04:46Z",
-              "p": 507.6002,
+              "t": "2026-12-04T20:05:00Z",
+              "p": 507.69,
+              "v": 14308
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 507.395,
+              "v": 20361
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 507.52,
+              "v": 19947
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 506.71,
+              "v": 34130
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 506.86,
+              "v": 17035
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 507.32,
+              "v": 134631
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 507.79,
+              "v": 83718
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 507.8,
+              "v": 17605
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 508.14,
+              "v": 32705
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 508.0,
+              "v": 52333
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 507.73,
+              "v": 79686
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 507.56,
               "v": 0
             }
           ],
@@ -19218,35 +19838,35 @@
       "symbol": "QQQ",
       "label": "Nasdaq-100 (QQQ)",
       "market_key": "nasdaq_100",
-      "cot_score": 74,
-      "cot_label": "BULLISH",
+      "cot_score": 52,
+      "cot_label": "NEUTRAL",
       "pulse_score": 0,
       "pulse_label": "BEARISH",
-      "confluence_score": 41,
-      "confluence_label": "NEUTRAL",
+      "confluence_score": 29,
+      "confluence_label": "BEARISH",
       "intraday": {
         "symbol": "QQQ",
         "label": "Nasdaq-100",
-        "as_of_utc": "2026-12-04T20:05:16Z",
-        "last_price": 654.18,
-        "day_change_pct": -2.67,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 654.41,
+        "day_change_pct": -2.64,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 657.9725,
-          "price_vs_vwap_pct": -0.58,
+          "vwap": 656.8406,
+          "price_vs_vwap_pct": -0.37,
           "opening_range_high": 663.9,
           "opening_range_low": 656.21,
           "opening_range_state": "Below OR Low",
-          "ema20": 656.209,
-          "ema50": 656.9367,
+          "ema20": 654.9324,
+          "ema50": 655.9837,
           "ema_stack": "Bear Stack",
           "pivot": 670.3333,
-          "price_vs_pivot_pct": -2.41,
+          "price_vs_pivot_pct": -2.38,
           "prior_day_high": 675.47,
           "prior_day_low": 663.42,
-          "price_vs_prior_high_pct": -3.15,
-          "price_vs_prior_low_pct": -1.39,
+          "price_vs_prior_high_pct": -3.12,
+          "price_vs_prior_low_pct": -1.36,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -19254,7 +19874,7 @@
             {
               "t": "2026-12-04T14:30:00Z",
               "p": 663.37,
-              "v": 5308829
+              "v": 5308819
             },
             {
               "t": "2026-12-04T14:35:00Z",
@@ -19264,7 +19884,7 @@
             {
               "t": "2026-12-04T14:40:00Z",
               "p": 660.7491,
-              "v": 876810
+              "v": 876695
             },
             {
               "t": "2026-12-04T14:45:00Z",
@@ -19314,17 +19934,17 @@
             {
               "t": "2026-12-04T15:30:00Z",
               "p": 654.73,
-              "v": 17071979
+              "v": 812322
             },
             {
               "t": "2026-12-04T15:35:00Z",
               "p": 655.8,
-              "v": 17471204
+              "v": 429534
             },
             {
               "t": "2026-12-04T15:40:00Z",
               "p": 656.66,
-              "v": 17735055
+              "v": 395047
             },
             {
               "t": "2026-12-04T15:45:00Z",
@@ -19344,7 +19964,7 @@
             {
               "t": "2026-12-04T16:00:00Z",
               "p": 655.46,
-              "v": 342340
+              "v": 342295
             },
             {
               "t": "2026-12-04T16:05:00Z",
@@ -19359,7 +19979,7 @@
             {
               "t": "2026-12-04T16:15:00Z",
               "p": 657.568,
-              "v": 20417617
+              "v": 536599
             },
             {
               "t": "2026-12-04T16:20:00Z",
@@ -19369,7 +19989,7 @@
             {
               "t": "2026-12-04T16:25:00Z",
               "p": 658.4325,
-              "v": 42518377
+              "v": 521812
             },
             {
               "t": "2026-12-04T16:30:00Z",
@@ -19379,32 +19999,32 @@
             {
               "t": "2026-12-04T16:35:00Z",
               "p": 658.9199,
-              "v": 22481961
+              "v": 462909
             },
             {
               "t": "2026-12-04T16:40:00Z",
               "p": 657.58,
-              "v": 22552814
+              "v": 250658
             },
             {
               "t": "2026-12-04T16:45:00Z",
               "p": 658.622,
-              "v": 22945974
+              "v": 328261
             },
             {
               "t": "2026-12-04T16:50:00Z",
               "p": 659.24,
-              "v": 46042175
+              "v": 260304
             },
             {
               "t": "2026-12-04T16:55:00Z",
               "p": 659.55,
-              "v": 47158412
+              "v": 462255
             },
             {
               "t": "2026-12-04T17:00:00Z",
               "p": 659.135,
-              "v": 375348
+              "v": 375261
             },
             {
               "t": "2026-12-04T17:05:00Z",
@@ -19419,7 +20039,7 @@
             {
               "t": "2026-12-04T17:15:00Z",
               "p": 657.99,
-              "v": 230295
+              "v": 230163
             },
             {
               "t": "2026-12-04T17:20:00Z",
@@ -19434,7 +20054,7 @@
             {
               "t": "2026-12-04T17:30:00Z",
               "p": 657.3,
-              "v": 241354
+              "v": 241187
             },
             {
               "t": "2026-12-04T17:35:00Z",
@@ -19454,12 +20074,12 @@
             {
               "t": "2026-12-04T17:50:00Z",
               "p": 656.1159,
-              "v": 26984968
+              "v": 232616
             },
             {
               "t": "2026-12-04T17:55:00Z",
               "p": 655.28,
-              "v": 440393
+              "v": 440352
             },
             {
               "t": "2026-12-04T18:00:00Z",
@@ -19474,12 +20094,12 @@
             {
               "t": "2026-12-04T18:10:00Z",
               "p": 654.89,
-              "v": 284378
+              "v": 284358
             },
             {
               "t": "2026-12-04T18:15:00Z",
               "p": 654.71,
-              "v": 339455
+              "v": 339395
             },
             {
               "t": "2026-12-04T18:20:00Z",
@@ -19509,7 +20129,7 @@
             {
               "t": "2026-12-04T18:45:00Z",
               "p": 656.44,
-              "v": 193761
+              "v": 193737
             },
             {
               "t": "2026-12-04T18:50:00Z",
@@ -19529,12 +20149,12 @@
             {
               "t": "2026-12-04T19:05:00Z",
               "p": 656.605,
-              "v": 273396
+              "v": 273291
             },
             {
               "t": "2026-12-04T19:10:00Z",
               "p": 657.71,
-              "v": 421050
+              "v": 420825
             },
             {
               "t": "2026-12-04T19:15:00Z",
@@ -19569,7 +20189,7 @@
             {
               "t": "2026-12-04T19:45:00Z",
               "p": 656.64,
-              "v": 233297
+              "v": 233269
             },
             {
               "t": "2026-12-04T19:50:00Z",
@@ -19579,7 +20199,7 @@
             {
               "t": "2026-12-04T19:55:00Z",
               "p": 655.54,
-              "v": 407428
+              "v": 407228
             },
             {
               "t": "2026-12-04T20:00:00Z",
@@ -19587,8 +20207,63 @@
               "v": 601438
             },
             {
-              "t": "2026-12-04T20:05:16Z",
-              "p": 654.18,
+              "t": "2026-12-04T20:05:00Z",
+              "p": 654.668,
+              "v": 804103
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 654.6,
+              "v": 371076
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 654.865,
+              "v": 369322
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 652.66,
+              "v": 1579423
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 652.9,
+              "v": 1326836
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 653.99,
+              "v": 658129
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 654.52,
+              "v": 627103
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 654.11,
+              "v": 736227
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 654.8,
+              "v": 848951
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 654.74,
+              "v": 1157976
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 654.55,
+              "v": 3340161
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 654.41,
               "v": 0
             }
           ],
@@ -19991,35 +20666,35 @@
       "symbol": "SPY",
       "label": "S&P 500 (SPY)",
       "market_key": "sp_500",
-      "cot_score": 61,
-      "cot_label": "BULLISH",
+      "cot_score": 56,
+      "cot_label": "NEUTRAL",
       "pulse_score": 0,
       "pulse_label": "BEARISH",
-      "confluence_score": 34,
+      "confluence_score": 31,
       "confluence_label": "BEARISH",
       "intraday": {
         "symbol": "SPY",
         "label": "S&P 500",
-        "as_of_utc": "2026-12-04T20:05:17Z",
-        "last_price": 727.405,
-        "day_change_pct": -1.59,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 728.08,
+        "day_change_pct": -1.5,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 730.7025,
-          "price_vs_vwap_pct": -0.45,
+          "vwap": 729.7699,
+          "price_vs_vwap_pct": -0.23,
           "opening_range_high": 736.2,
           "opening_range_low": 730.47,
           "opening_range_state": "Below OR Low",
-          "ema20": 728.9206,
-          "ema50": 729.8639,
+          "ema20": 728.1307,
+          "ema50": 729.0769,
           "ema_stack": "Bear Stack",
           "pivot": 737.5817,
-          "price_vs_pivot_pct": -1.38,
+          "price_vs_pivot_pct": -1.29,
           "prior_day_high": 740.735,
           "prior_day_low": 732.98,
-          "price_vs_prior_high_pct": -1.8,
-          "price_vs_prior_low_pct": -0.76,
+          "price_vs_prior_high_pct": -1.71,
+          "price_vs_prior_low_pct": -0.67,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -20042,7 +20717,7 @@
             {
               "t": "2026-12-04T14:45:00Z",
               "p": 730.7463,
-              "v": 1085749
+              "v": 1085725
             },
             {
               "t": "2026-12-04T14:50:00Z",
@@ -20052,7 +20727,7 @@
             {
               "t": "2026-12-04T14:55:00Z",
               "p": 732.3699,
-              "v": 524844
+              "v": 524790
             },
             {
               "t": "2026-12-04T15:00:00Z",
@@ -20067,12 +20742,12 @@
             {
               "t": "2026-12-04T15:10:00Z",
               "p": 730.7002,
-              "v": 768376
+              "v": 768280
             },
             {
               "t": "2026-12-04T15:15:00Z",
               "p": 731.315,
-              "v": 11262433
+              "v": 874310
             },
             {
               "t": "2026-12-04T15:20:00Z",
@@ -20082,12 +20757,12 @@
             {
               "t": "2026-12-04T15:25:00Z",
               "p": 730.07,
-              "v": 12391734
+              "v": 372489
             },
             {
               "t": "2026-12-04T15:30:00Z",
               "p": 729.74,
-              "v": 14318167
+              "v": 2022929
             },
             {
               "t": "2026-12-04T15:35:00Z",
@@ -20117,17 +20792,17 @@
             {
               "t": "2026-12-04T16:00:00Z",
               "p": 730.12,
-              "v": 336732
+              "v": 336730
             },
             {
               "t": "2026-12-04T16:05:00Z",
               "p": 730.38,
-              "v": 371999
+              "v": 371997
             },
             {
               "t": "2026-12-04T16:10:00Z",
               "p": 730.99,
-              "v": 447156
+              "v": 447082
             },
             {
               "t": "2026-12-04T16:15:00Z",
@@ -20142,7 +20817,7 @@
             {
               "t": "2026-12-04T16:25:00Z",
               "p": 731.4,
-              "v": 18566992
+              "v": 308310
             },
             {
               "t": "2026-12-04T16:30:00Z",
@@ -20152,7 +20827,7 @@
             {
               "t": "2026-12-04T16:35:00Z",
               "p": 731.8,
-              "v": 18984446
+              "v": 278634
             },
             {
               "t": "2026-12-04T16:40:00Z",
@@ -20182,7 +20857,7 @@
             {
               "t": "2026-12-04T17:05:00Z",
               "p": 731.36,
-              "v": 185164
+              "v": 185163
             },
             {
               "t": "2026-12-04T17:10:00Z",
@@ -20197,7 +20872,7 @@
             {
               "t": "2026-12-04T17:20:00Z",
               "p": 731.36,
-              "v": 217223
+              "v": 217182
             },
             {
               "t": "2026-12-04T17:25:00Z",
@@ -20207,17 +20882,17 @@
             {
               "t": "2026-12-04T17:30:00Z",
               "p": 730.38,
-              "v": 271111
+              "v": 271070
             },
             {
               "t": "2026-12-04T17:35:00Z",
               "p": 729.11,
-              "v": 451678
+              "v": 451646
             },
             {
               "t": "2026-12-04T17:40:00Z",
               "p": 729.825,
-              "v": 467557
+              "v": 467488
             },
             {
               "t": "2026-12-04T17:45:00Z",
@@ -20227,7 +20902,7 @@
             {
               "t": "2026-12-04T17:50:00Z",
               "p": 729.64,
-              "v": 23064691
+              "v": 349358
             },
             {
               "t": "2026-12-04T17:55:00Z",
@@ -20252,12 +20927,12 @@
             {
               "t": "2026-12-04T18:15:00Z",
               "p": 728.11,
-              "v": 514851
+              "v": 514731
             },
             {
               "t": "2026-12-04T18:20:00Z",
               "p": 729.023,
-              "v": 363644
+              "v": 363420
             },
             {
               "t": "2026-12-04T18:25:00Z",
@@ -20282,7 +20957,7 @@
             {
               "t": "2026-12-04T18:45:00Z",
               "p": 729.07,
-              "v": 205813
+              "v": 0
             },
             {
               "t": "2026-12-04T18:50:00Z",
@@ -20292,7 +20967,7 @@
             {
               "t": "2026-12-04T18:55:00Z",
               "p": 728.52,
-              "v": 420165
+              "v": 420136
             },
             {
               "t": "2026-12-04T19:00:00Z",
@@ -20302,12 +20977,12 @@
             {
               "t": "2026-12-04T19:05:00Z",
               "p": 729.205,
-              "v": 262237
+              "v": 262225
             },
             {
               "t": "2026-12-04T19:10:00Z",
               "p": 729.8313,
-              "v": 409960
+              "v": 409940
             },
             {
               "t": "2026-12-04T19:15:00Z",
@@ -20332,7 +21007,7 @@
             {
               "t": "2026-12-04T19:35:00Z",
               "p": 729.945,
-              "v": 223460
+              "v": 223454
             },
             {
               "t": "2026-12-04T19:40:00Z",
@@ -20346,22 +21021,77 @@
             },
             {
               "t": "2026-12-04T19:50:00Z",
-              "p": 729.16,
-              "v": 395970
+              "p": 729.17,
+              "v": 533846
             },
             {
               "t": "2026-12-04T19:55:00Z",
               "p": 728.46,
-              "v": 589503
+              "v": 589369
             },
             {
               "t": "2026-12-04T20:00:00Z",
-              "p": 727.46,
-              "v": 774641
+              "p": 727.44,
+              "v": 774621
             },
             {
-              "t": "2026-12-04T20:05:17Z",
-              "p": 727.405,
+              "t": "2026-12-04T20:05:00Z",
+              "p": 727.65,
+              "v": 636280
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 727.44,
+              "v": 547096
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 727.634,
+              "v": 529353
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 726.11,
+              "v": 2178503
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 726.35,
+              "v": 1501657
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 727.265,
+              "v": 1029184
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 727.87,
+              "v": 1201662
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 727.8,
+              "v": 1546431
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 728.29,
+              "v": 1060619
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 728.34,
+              "v": 1826181
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 728.16,
+              "v": 3339774
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 728.08,
               "v": 0
             }
           ],
@@ -20764,35 +21494,35 @@
       "symbol": "DX-Y.NYB",
       "label": "Dollar Index (DXY)",
       "market_key": "dxy",
-      "cot_score": 66,
+      "cot_score": 64,
       "cot_label": "BULLISH",
-      "pulse_score": 66,
+      "pulse_score": 82,
       "pulse_label": "BULLISH",
-      "confluence_score": 66,
+      "confluence_score": 72,
       "confluence_label": "BULLISH",
       "intraday": {
         "symbol": "DX-Y.NYB",
         "label": "U.S. Dollar Index",
-        "as_of_utc": "2026-12-04T19:55:16Z",
-        "last_price": 104.902,
-        "day_change_pct": -0.13,
-        "pulse_score": 66,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 104.923,
+        "day_change_pct": 0.02,
+        "pulse_score": 82,
         "pulse_label": "BULLISH",
         "metrics": {
-          "vwap": 104.8731,
-          "price_vs_vwap_pct": 0.03,
+          "vwap": 104.878,
+          "price_vs_vwap_pct": 0.04,
           "opening_range_high": 104.976,
           "opening_range_low": 104.835,
           "opening_range_state": "Inside OR",
-          "ema20": 104.9019,
-          "ema50": 104.8936,
+          "ema20": 104.9042,
+          "ema50": 104.8977,
           "ema_stack": "Bull Stack",
           "pivot": 105.028,
-          "price_vs_pivot_pct": -0.12,
+          "price_vs_pivot_pct": -0.1,
           "prior_day_high": 105.101,
           "prior_day_low": 104.923,
-          "price_vs_prior_high_pct": -0.19,
-          "price_vs_prior_low_pct": -0.02,
+          "price_vs_prior_high_pct": -0.17,
+          "price_vs_prior_low_pct": 0.0,
           "session_structure": "Rotation Around VWAP"
         },
         "spark": {
@@ -21123,8 +21853,73 @@
               "v": 0
             },
             {
-              "t": "2026-12-04T19:55:16Z",
-              "p": 104.902,
+              "t": "2026-12-04T19:55:00Z",
+              "p": 104.898,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:00:00Z",
+              "p": 104.898,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 104.903,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 104.909,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 104.905,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 104.89,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 104.895,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 104.899,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 104.9,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 104.915,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 104.885,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 104.903,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 104.919,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 104.923,
               "v": 0
             }
           ],
@@ -21532,35 +22327,35 @@
       "symbol": "^RUT",
       "label": "Russell 2000 (RUT)",
       "market_key": "russell_2000",
-      "cot_score": 59,
-      "cot_label": "NEUTRAL",
-      "pulse_score": 0,
+      "cot_score": 33,
+      "cot_label": "BEARISH",
+      "pulse_score": 18,
       "pulse_label": "BEARISH",
-      "confluence_score": 32,
+      "confluence_score": 26,
       "confluence_label": "BEARISH",
       "intraday": {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "as_of_utc": "2026-12-04T19:50:15Z",
-        "last_price": 2772.1572,
-        "day_change_pct": -0.24,
-        "pulse_score": 0,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 2772.9048,
+        "day_change_pct": -0.21,
+        "pulse_score": 18,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 2780.6478,
-          "price_vs_vwap_pct": -0.31,
+          "vwap": 2778.9383,
+          "price_vs_vwap_pct": -0.22,
           "opening_range_high": 2791.5984,
           "opening_range_low": 2780.6323,
           "opening_range_state": "Below OR Low",
-          "ema20": 2775.789,
-          "ema50": 2779.2886,
-          "ema_stack": "Bear Stack",
+          "ema20": 2772.7544,
+          "ema50": 2775.8676,
+          "ema_stack": "Mixed Stack",
           "pivot": 2770.0457,
-          "price_vs_pivot_pct": 0.08,
+          "price_vs_pivot_pct": 0.1,
           "prior_day_high": 2781.127,
           "prior_day_low": 2750.1077,
-          "price_vs_prior_high_pct": -0.32,
-          "price_vs_prior_low_pct": 0.8,
+          "price_vs_prior_high_pct": -0.3,
+          "price_vs_prior_low_pct": 0.83,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -21886,8 +22681,78 @@
               "v": 0
             },
             {
-              "t": "2026-12-04T19:50:15Z",
-              "p": 2772.1572,
+              "t": "2026-12-04T19:50:00Z",
+              "p": 2771.9514,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T19:55:00Z",
+              "p": 2770.4307,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:00:00Z",
+              "p": 2768.0513,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 2768.7939,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 2769.6763,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 2769.938,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 2767.198,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 2768.0044,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 2769.53,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 2773.1975,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 2773.4907,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 2776.4395,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 2774.3276,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 2772.24,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 2772.9048,
               "v": 0
             }
           ],
@@ -22290,36 +23155,36 @@
       "symbol": "^VIX",
       "label": "VIX Futures (VX)",
       "market_key": "vix",
-      "cot_score": 59,
-      "cot_label": "NEUTRAL",
-      "pulse_score": 34,
-      "pulse_label": "BEARISH",
-      "confluence_score": 48,
-      "confluence_label": "NEUTRAL",
+      "cot_score": 66,
+      "cot_label": "BULLISH",
+      "pulse_score": 100,
+      "pulse_label": "BULLISH",
+      "confluence_score": 81,
+      "confluence_label": "BULLISH",
       "intraday": {
         "symbol": "^VIX",
         "label": "VIX Futures",
-        "as_of_utc": "2026-12-04T19:50:16Z",
-        "last_price": 20.51,
-        "day_change_pct": 11.11,
-        "pulse_score": 34,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-04T21:15:00Z",
+        "last_price": 21.67,
+        "day_change_pct": 17.39,
+        "pulse_score": 100,
+        "pulse_label": "BULLISH",
         "metrics": {
-          "vwap": 20.6151,
-          "price_vs_vwap_pct": -0.51,
+          "vwap": 20.8721,
+          "price_vs_vwap_pct": 3.82,
           "opening_range_high": 21.48,
           "opening_range_low": 20.51,
-          "opening_range_state": "Inside OR",
-          "ema20": 20.5348,
-          "ema50": 20.6955,
-          "ema_stack": "Bear Stack",
+          "opening_range_state": "Above OR High",
+          "ema20": 21.5062,
+          "ema50": 21.1906,
+          "ema_stack": "Bull Stack",
           "pivot": 18.7133,
-          "price_vs_pivot_pct": 9.6,
+          "price_vs_pivot_pct": 15.8,
           "prior_day_high": 19.63,
           "prior_day_low": 18.06,
-          "price_vs_prior_high_pct": 4.48,
-          "price_vs_prior_low_pct": 13.57,
-          "session_structure": "Trend Continuation"
+          "price_vs_prior_high_pct": 10.39,
+          "price_vs_prior_low_pct": 19.99,
+          "session_structure": "AM Range Breakout Up"
         },
         "spark": {
           "today": [
@@ -22584,8 +23449,93 @@
               "v": 0
             },
             {
-              "t": "2026-12-04T19:50:16Z",
-              "p": 20.51,
+              "t": "2026-12-04T19:50:00Z",
+              "p": 20.36,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T19:55:00Z",
+              "p": 20.59,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:00:00Z",
+              "p": 21.55,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 21.55,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 21.52,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 21.51,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 22.07,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 22.27,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 21.92,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 21.68,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 21.77,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 21.75,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 21.72,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 21.77,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 21.78,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:05:00Z",
+              "p": 21.83,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:10:00Z",
+              "p": 21.65,
+              "v": 0
+            },
+            {
+              "t": "2026-12-04T21:15:00Z",
+              "p": 21.67,
               "v": 0
             }
           ],
@@ -22943,20 +23893,20 @@
       "symbol": "6E=F",
       "label": "Euro FX (6E)",
       "market_key": "eur_usd",
-      "cot_score": 67,
+      "cot_score": 69,
       "cot_label": "BULLISH",
-      "pulse_score": 52,
-      "pulse_label": "NEUTRAL",
-      "confluence_score": 60,
-      "confluence_label": "BULLISH",
+      "pulse_score": 34,
+      "pulse_label": "BEARISH",
+      "confluence_score": 53,
+      "confluence_label": "NEUTRAL",
       "intraday": {
         "symbol": "6E=F",
         "label": "EUR/USD Futures",
-        "as_of_utc": "2026-12-04T19:55:04Z",
-        "last_price": 1.0834,
-        "day_change_pct": 0.12,
-        "pulse_score": 52,
-        "pulse_label": "NEUTRAL",
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 1.0833,
+        "day_change_pct": 0.11,
+        "pulse_score": 34,
+        "pulse_label": "BEARISH",
         "metrics": {
           "vwap": 1.0839,
           "price_vs_vwap_pct": -0.05,
@@ -22965,13 +23915,13 @@
           "opening_range_state": "Inside OR",
           "ema20": 1.0834,
           "ema50": 1.0835,
-          "ema_stack": "Mixed Stack",
+          "ema_stack": "Bear Stack",
           "pivot": 1.0822,
-          "price_vs_pivot_pct": 0.11,
+          "price_vs_pivot_pct": 0.1,
           "prior_day_high": 1.0835,
           "prior_day_low": 1.0811,
-          "price_vs_prior_high_pct": -0.01,
-          "price_vs_prior_low_pct": 0.21,
+          "price_vs_prior_high_pct": -0.02,
+          "price_vs_prior_low_pct": 0.2,
           "session_structure": "Rotation Around VWAP"
         },
         "spark": {
@@ -23303,13 +24253,73 @@
             },
             {
               "t": "2026-12-04T19:55:00Z",
-              "p": 1.0834,
-              "v": 0
+              "p": 1.0835,
+              "v": 3097
             },
             {
-              "t": "2026-12-04T19:55:04Z",
+              "t": "2026-12-04T20:00:00Z",
               "p": 1.0834,
-              "v": 0
+              "v": 1087
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 1.0834,
+              "v": 898
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 1.0833,
+              "v": 329
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 1.0834,
+              "v": 184
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 1.0835,
+              "v": 539
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 1.0835,
+              "v": 783
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 1.0835,
+              "v": 291
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 1.0834,
+              "v": 122
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 1.0833,
+              "v": 1125
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 1.0836,
+              "v": 1081
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 1.0834,
+              "v": 365
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 1.0833,
+              "v": 570
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 1.0833,
+              "v": 1122
             }
           ],
           "yesterday": [
@@ -23716,35 +24726,35 @@
       "symbol": "ZN=F",
       "label": "10-Year T-Notes (ZN)",
       "market_key": "treasury_10y",
-      "cot_score": 51,
+      "cot_score": 52,
       "cot_label": "NEUTRAL",
-      "pulse_score": 34,
-      "pulse_label": "BEARISH",
-      "confluence_score": 43,
-      "confluence_label": "NEUTRAL",
+      "pulse_score": 70,
+      "pulse_label": "BULLISH",
+      "confluence_score": 60,
+      "confluence_label": "BULLISH",
       "intraday": {
         "symbol": "ZN=F",
         "label": "10-Year U.S. Treasury Notes",
-        "as_of_utc": "2026-12-04T19:55:18Z",
-        "last_price": 105.875,
-        "day_change_pct": 0.36,
-        "pulse_score": 34,
-        "pulse_label": "BEARISH",
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 105.9219,
+        "day_change_pct": 0.4,
+        "pulse_score": 70,
+        "pulse_label": "BULLISH",
         "metrics": {
-          "vwap": 105.9601,
-          "price_vs_vwap_pct": -0.08,
+          "vwap": 105.9513,
+          "price_vs_vwap_pct": -0.03,
           "opening_range_high": 106.0469,
           "opening_range_low": 105.7344,
           "opening_range_state": "Inside OR",
-          "ema20": 105.8865,
-          "ema50": 105.9054,
-          "ema_stack": "Bear Stack",
+          "ema20": 105.9211,
+          "ema50": 105.9186,
+          "ema_stack": "Bull Stack",
           "pivot": 105.4896,
-          "price_vs_pivot_pct": 0.37,
+          "price_vs_pivot_pct": 0.41,
           "prior_day_high": 105.6875,
           "prior_day_low": 105.375,
-          "price_vs_prior_high_pct": 0.18,
-          "price_vs_prior_low_pct": 0.47,
+          "price_vs_prior_high_pct": 0.22,
+          "price_vs_prior_low_pct": 0.52,
           "session_structure": "Rotation Around VWAP"
         },
         "spark": {
@@ -24076,13 +25086,73 @@
             },
             {
               "t": "2026-12-04T19:55:00Z",
-              "p": 105.8594,
-              "v": 0
+              "p": 105.875,
+              "v": 86662
             },
             {
-              "t": "2026-12-04T19:55:18Z",
-              "p": 105.875,
-              "v": 0
+              "t": "2026-12-04T20:00:00Z",
+              "p": 105.9219,
+              "v": 26772
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 105.9531,
+              "v": 22915
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 105.9375,
+              "v": 20421
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 105.9375,
+              "v": 5097
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 105.9844,
+              "v": 45642
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 105.9688,
+              "v": 21842
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 105.9219,
+              "v": 8420
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 105.9219,
+              "v": 5415
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 105.9219,
+              "v": 13160
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 105.9375,
+              "v": 3868
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 105.9219,
+              "v": 7354
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 105.9219,
+              "v": 32817
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 105.9219,
+              "v": 8538
             }
           ],
           "yesterday": [
@@ -24489,35 +25559,35 @@
       "symbol": "ZT=F",
       "label": "2-Year T-Notes (ZT)",
       "market_key": "treasury_2y",
-      "cot_score": 59,
+      "cot_score": 50,
       "cot_label": "NEUTRAL",
       "pulse_score": 34,
       "pulse_label": "BEARISH",
-      "confluence_score": 48,
+      "confluence_score": 43,
       "confluence_label": "NEUTRAL",
       "intraday": {
         "symbol": "ZT=F",
         "label": "2-Year U.S. Treasury Notes",
-        "as_of_utc": "2026-12-04T19:55:18Z",
-        "last_price": 101.8008,
-        "day_change_pct": 0.11,
+        "as_of_utc": "2026-12-04T21:00:00Z",
+        "last_price": 101.8125,
+        "day_change_pct": 0.12,
         "pulse_score": 34,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 101.8341,
-          "price_vs_vwap_pct": -0.03,
+          "vwap": 101.8305,
+          "price_vs_vwap_pct": -0.02,
           "opening_range_high": 101.8594,
           "opening_range_low": 101.7695,
           "opening_range_state": "Inside OR",
-          "ema20": 101.8119,
-          "ema50": 101.8173,
+          "ema20": 101.8166,
+          "ema50": 101.8185,
           "ema_stack": "Bear Stack",
           "pivot": 101.6836,
-          "price_vs_pivot_pct": 0.12,
+          "price_vs_pivot_pct": 0.13,
           "prior_day_high": 101.7383,
           "prior_day_low": 101.6523,
-          "price_vs_prior_high_pct": 0.06,
-          "price_vs_prior_low_pct": 0.15,
+          "price_vs_prior_high_pct": 0.07,
+          "price_vs_prior_low_pct": 0.16,
           "session_structure": "Rotation Around VWAP"
         },
         "spark": {
@@ -24849,13 +25919,73 @@
             },
             {
               "t": "2026-12-04T19:55:00Z",
-              "p": 101.8008,
-              "v": 0
+              "p": 101.8047,
+              "v": 18758
             },
             {
-              "t": "2026-12-04T19:55:18Z",
-              "p": 101.8008,
-              "v": 0
+              "t": "2026-12-04T20:00:00Z",
+              "p": 101.8203,
+              "v": 13056
+            },
+            {
+              "t": "2026-12-04T20:05:00Z",
+              "p": 101.8242,
+              "v": 6016
+            },
+            {
+              "t": "2026-12-04T20:10:00Z",
+              "p": 101.8203,
+              "v": 9895
+            },
+            {
+              "t": "2026-12-04T20:15:00Z",
+              "p": 101.8203,
+              "v": 965
+            },
+            {
+              "t": "2026-12-04T20:20:00Z",
+              "p": 101.8398,
+              "v": 12982
+            },
+            {
+              "t": "2026-12-04T20:25:00Z",
+              "p": 101.832,
+              "v": 8144
+            },
+            {
+              "t": "2026-12-04T20:30:00Z",
+              "p": 101.8242,
+              "v": 2216
+            },
+            {
+              "t": "2026-12-04T20:35:00Z",
+              "p": 101.8164,
+              "v": 3051
+            },
+            {
+              "t": "2026-12-04T20:40:00Z",
+              "p": 101.8086,
+              "v": 8511
+            },
+            {
+              "t": "2026-12-04T20:45:00Z",
+              "p": 101.8125,
+              "v": 2328
+            },
+            {
+              "t": "2026-12-04T20:50:00Z",
+              "p": 101.8125,
+              "v": 2589
+            },
+            {
+              "t": "2026-12-04T20:55:00Z",
+              "p": 101.8125,
+              "v": 11154
+            },
+            {
+              "t": "2026-12-04T21:00:00Z",
+              "p": 101.8125,
+              "v": 13878
             }
           ],
           "yesterday": [
@@ -25261,7 +26391,7 @@
   },
   "forex_factory": {
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
-    "fetched_at_utc": "2026-12-04T20:05:19Z",
+    "fetched_at_utc": "2026-12-05T02:28:23Z",
     "red_folder_count": 3,
     "high_impact_total_count": 10,
     "relevance_filter": "Major USD macro/Fed events for US index trading",
