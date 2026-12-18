@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T21:28:22Z",
+  "generated_at_utc": "2026-12-18T00:57:46Z",
   "source_url": "https://publicreporting.cftc.gov/resource/udgc-27he.json",
   "history_weeks": 208,
   "market_order": [
@@ -5527,25 +5527,25 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "as_of_utc": "2026-12-17T21:00:00Z",
-        "last_price": 719.05,
-        "day_change_pct": 3.29,
+        "last_price": 719.14,
+        "day_change_pct": 3.3,
         "pulse_score": 100,
         "pulse_label": "BULLISH",
         "metrics": {
           "vwap": 715.1928,
-          "price_vs_vwap_pct": 0.54,
+          "price_vs_vwap_pct": 0.55,
           "opening_range_high": 711.0253,
           "opening_range_low": 704.86,
           "opening_range_state": "Above OR High",
-          "ema20": 717.8024,
-          "ema50": 716.56,
+          "ema20": 717.811,
+          "ema50": 716.5636,
           "ema_stack": "Bull Stack",
           "pivot": 694.1567,
-          "price_vs_pivot_pct": 3.59,
+          "price_vs_pivot_pct": 3.6,
           "prior_day_high": 698.62,
           "prior_day_low": 687.76,
-          "price_vs_prior_high_pct": 2.92,
-          "price_vs_prior_low_pct": 4.55,
+          "price_vs_prior_high_pct": 2.94,
+          "price_vs_prior_low_pct": 4.56,
           "session_structure": "AM Range Breakout Up"
         },
         "spark": {
@@ -5942,7 +5942,7 @@
             },
             {
               "t": "2026-12-17T21:00:00Z",
-              "p": 719.05,
+              "p": 719.14,
               "v": 0
             }
           ],
@@ -7640,7 +7640,7 @@
         "label": "U.S. Dollar Index",
         "as_of_utc": "2026-12-17T21:00:00Z",
         "last_price": 106.052,
-        "day_change_pct": -0.53,
+        "day_change_pct": 0.01,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
@@ -11867,26 +11867,26 @@
       "intraday": {
         "symbol": "^VIX",
         "label": "VIX Futures",
-        "as_of_utc": "2026-12-17T21:10:00Z",
-        "last_price": 20.39,
-        "day_change_pct": -14.22,
+        "as_of_utc": "2026-12-17T21:15:00Z",
+        "last_price": 20.38,
+        "day_change_pct": -14.26,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 20.5987,
-          "price_vs_vwap_pct": -1.01,
+          "vwap": 20.5956,
+          "price_vs_vwap_pct": -1.05,
           "opening_range_high": 21.32,
           "opening_range_low": 21.12,
           "opening_range_state": "Below OR Low",
-          "ema20": 20.2984,
-          "ema50": 20.4597,
+          "ema20": 20.3062,
+          "ema50": 20.4565,
           "ema_stack": "Mixed Stack",
           "pivot": 24.1133,
-          "price_vs_pivot_pct": -15.44,
+          "price_vs_pivot_pct": -15.48,
           "prior_day_high": 25.36,
           "prior_day_low": 23.23,
-          "price_vs_prior_high_pct": -19.6,
-          "price_vs_prior_low_pct": -12.23,
+          "price_vs_prior_high_pct": -19.64,
+          "price_vs_prior_low_pct": -12.27,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -12234,6 +12234,11 @@
             {
               "t": "2026-12-17T21:10:00Z",
               "p": 20.39,
+              "v": 0
+            },
+            {
+              "t": "2026-12-17T21:15:00Z",
+              "p": 20.38,
               "v": 0
             }
           ],
@@ -13886,7 +13891,7 @@
         "label": "EUR/USD Futures",
         "as_of_utc": "2026-12-17T21:00:00Z",
         "last_price": 1.0767,
-        "day_change_pct": 0.57,
+        "day_change_pct": 0.0,
         "pulse_score": 100,
         "pulse_label": "BULLISH",
         "metrics": {
@@ -16003,7 +16008,7 @@
         "label": "10-Year U.S. Treasury Notes",
         "as_of_utc": "2026-12-17T21:00:00Z",
         "last_price": 106.125,
-        "day_change_pct": -0.57,
+        "day_change_pct": -0.12,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
@@ -18120,7 +18125,7 @@
         "label": "2-Year U.S. Treasury Notes",
         "as_of_utc": "2026-12-17T21:00:00Z",
         "last_price": 101.8125,
-        "day_change_pct": -0.2,
+        "day_change_pct": -0.05,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
@@ -20671,25 +20676,25 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "as_of_utc": "2026-12-17T21:00:00Z",
-        "last_price": 719.05,
-        "day_change_pct": 3.29,
+        "last_price": 719.14,
+        "day_change_pct": 3.3,
         "pulse_score": 100,
         "pulse_label": "BULLISH",
         "metrics": {
           "vwap": 715.1928,
-          "price_vs_vwap_pct": 0.54,
+          "price_vs_vwap_pct": 0.55,
           "opening_range_high": 711.0253,
           "opening_range_low": 704.86,
           "opening_range_state": "Above OR High",
-          "ema20": 717.8024,
-          "ema50": 716.56,
+          "ema20": 717.811,
+          "ema50": 716.5636,
           "ema_stack": "Bull Stack",
           "pivot": 694.1567,
-          "price_vs_pivot_pct": 3.59,
+          "price_vs_pivot_pct": 3.6,
           "prior_day_high": 698.62,
           "prior_day_low": 687.76,
-          "price_vs_prior_high_pct": 2.92,
-          "price_vs_prior_low_pct": 4.55,
+          "price_vs_prior_high_pct": 2.94,
+          "price_vs_prior_low_pct": 4.56,
           "session_structure": "AM Range Breakout Up"
         },
         "spark": {
@@ -21086,7 +21091,7 @@
             },
             {
               "t": "2026-12-17T21:00:00Z",
-              "p": 719.05,
+              "p": 719.14,
               "v": 0
             }
           ],
@@ -21500,7 +21505,7 @@
         "label": "U.S. Dollar Index",
         "as_of_utc": "2026-12-17T21:00:00Z",
         "last_price": 106.052,
-        "day_change_pct": -0.53,
+        "day_change_pct": 0.01,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
@@ -23159,26 +23164,26 @@
       "intraday": {
         "symbol": "^VIX",
         "label": "VIX Futures",
-        "as_of_utc": "2026-12-17T21:10:00Z",
-        "last_price": 20.39,
-        "day_change_pct": -14.22,
+        "as_of_utc": "2026-12-17T21:15:00Z",
+        "last_price": 20.38,
+        "day_change_pct": -14.26,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 20.5987,
-          "price_vs_vwap_pct": -1.01,
+          "vwap": 20.5956,
+          "price_vs_vwap_pct": -1.05,
           "opening_range_high": 21.32,
           "opening_range_low": 21.12,
           "opening_range_state": "Below OR Low",
-          "ema20": 20.2984,
-          "ema50": 20.4597,
+          "ema20": 20.3062,
+          "ema50": 20.4565,
           "ema_stack": "Mixed Stack",
           "pivot": 24.1133,
-          "price_vs_pivot_pct": -15.44,
+          "price_vs_pivot_pct": -15.48,
           "prior_day_high": 25.36,
           "prior_day_low": 23.23,
-          "price_vs_prior_high_pct": -19.6,
-          "price_vs_prior_low_pct": -12.23,
+          "price_vs_prior_high_pct": -19.64,
+          "price_vs_prior_low_pct": -12.27,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -23526,6 +23531,11 @@
             {
               "t": "2026-12-17T21:10:00Z",
               "p": 20.39,
+              "v": 0
+            },
+            {
+              "t": "2026-12-17T21:15:00Z",
+              "p": 20.38,
               "v": 0
             }
           ],
@@ -23894,7 +23904,7 @@
         "label": "EUR/USD Futures",
         "as_of_utc": "2026-12-17T21:00:00Z",
         "last_price": 1.0767,
-        "day_change_pct": 0.57,
+        "day_change_pct": 0.0,
         "pulse_score": 100,
         "pulse_label": "BULLISH",
         "metrics": {
@@ -24727,7 +24737,7 @@
         "label": "10-Year U.S. Treasury Notes",
         "as_of_utc": "2026-12-17T21:00:00Z",
         "last_price": 106.125,
-        "day_change_pct": -0.57,
+        "day_change_pct": -0.12,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
@@ -25560,7 +25570,7 @@
         "label": "2-Year U.S. Treasury Notes",
         "as_of_utc": "2026-12-17T21:00:00Z",
         "last_price": 101.8125,
-        "day_change_pct": -0.2,
+        "day_change_pct": -0.05,
         "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
@@ -26381,7 +26391,7 @@
   },
   "forex_factory": {
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
-    "fetched_at_utc": "2026-12-17T21:28:24Z",
+    "fetched_at_utc": "2026-12-18T00:57:48Z",
     "red_folder_count": 4,
     "high_impact_total_count": 21,
     "relevance_filter": "Major USD macro/Fed events for US index trading",
