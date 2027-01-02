@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T19:14:42Z",
+  "generated_at_utc": "2027-01-02T00:44:48Z",
   "source_url": "https://publicreporting.cftc.gov/resource/udgc-27he.json",
   "history_weeks": 208,
   "market_order": [
@@ -15,7 +15,7 @@
   ],
   "meta": {
     "timezone": "America/New_York",
-    "next_cot_release_utc": "2027-01-01T20:30:00Z",
+    "next_cot_release_utc": "2027-01-08T20:30:00Z",
     "refresh_policy": "Hourly during US cash session, plus post-CFTC Friday refresh."
   },
   "markets": {
@@ -11867,26 +11867,26 @@
       "intraday": {
         "symbol": "^VIX",
         "label": "VIX Futures",
-        "as_of_utc": "2026-12-31T21:15:00Z",
-        "last_price": 17.69,
-        "day_change_pct": 0.0,
-        "pulse_score": 16,
+        "as_of_utc": "2026-12-31T21:10:00Z",
+        "last_price": 17.68,
+        "day_change_pct": -0.06,
+        "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 18.492,
-          "price_vs_vwap_pct": -4.34,
+          "vwap": 18.5036,
+          "price_vs_vwap_pct": -4.45,
           "opening_range_high": 18.55,
           "opening_range_low": 17.94,
           "opening_range_state": "Below OR Low",
-          "ema20": 17.9601,
-          "ema50": 18.2461,
+          "ema20": 17.9885,
+          "ema50": 18.2688,
           "ema_stack": "Bear Stack",
           "pivot": 16.6533,
-          "price_vs_pivot_pct": 6.22,
+          "price_vs_pivot_pct": 6.16,
           "prior_day_high": 17.51,
           "prior_day_low": 15.64,
-          "price_vs_prior_high_pct": 1.03,
-          "price_vs_prior_low_pct": 13.11,
+          "price_vs_prior_high_pct": 0.97,
+          "price_vs_prior_low_pct": 13.04,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -12234,11 +12234,6 @@
             {
               "t": "2026-12-31T21:10:00Z",
               "p": 17.68,
-              "v": 0
-            },
-            {
-              "t": "2026-12-31T21:15:00Z",
-              "p": 17.69,
               "v": 0
             }
           ],
@@ -12592,15 +12587,15 @@
         }
       },
       "confluence": {
-        "score": 30,
+        "score": 23,
         "label": "BEARISH",
         "cot_score": 41,
-        "technical_score": 16,
+        "technical_score": 0,
         "cot_weight": 55,
         "technical_weight": 45,
-        "headline": "Bias bearish: favor failed bounces below 18.49.",
+        "headline": "Bias bearish: favor failed bounces below 18.50.",
         "bullets": [
-          "Short bias below VWAP 18.49.",
+          "Short bias below VWAP 18.50.",
           "Acceleration setup under OR low 17.94.",
           "If price reclaims and holds above VWAP, stand down."
         ]
@@ -20694,33 +20689,33 @@
       "market_key": "vix",
       "cot_score": 41,
       "cot_label": "NEUTRAL",
-      "pulse_score": 16,
+      "pulse_score": 0,
       "pulse_label": "BEARISH",
-      "confluence_score": 30,
+      "confluence_score": 23,
       "confluence_label": "BEARISH",
       "intraday": {
         "symbol": "^VIX",
         "label": "VIX Futures",
-        "as_of_utc": "2026-12-31T21:15:00Z",
-        "last_price": 17.69,
-        "day_change_pct": 0.0,
-        "pulse_score": 16,
+        "as_of_utc": "2026-12-31T21:10:00Z",
+        "last_price": 17.68,
+        "day_change_pct": -0.06,
+        "pulse_score": 0,
         "pulse_label": "BEARISH",
         "metrics": {
-          "vwap": 18.492,
-          "price_vs_vwap_pct": -4.34,
+          "vwap": 18.5036,
+          "price_vs_vwap_pct": -4.45,
           "opening_range_high": 18.55,
           "opening_range_low": 17.94,
           "opening_range_state": "Below OR Low",
-          "ema20": 17.9601,
-          "ema50": 18.2461,
+          "ema20": 17.9885,
+          "ema50": 18.2688,
           "ema_stack": "Bear Stack",
           "pivot": 16.6533,
-          "price_vs_pivot_pct": 6.22,
+          "price_vs_pivot_pct": 6.16,
           "prior_day_high": 17.51,
           "prior_day_low": 15.64,
-          "price_vs_prior_high_pct": 1.03,
-          "price_vs_prior_low_pct": 13.11,
+          "price_vs_prior_high_pct": 0.97,
+          "price_vs_prior_low_pct": 13.04,
           "session_structure": "AM Range Breakout Down"
         },
         "spark": {
@@ -21068,11 +21063,6 @@
             {
               "t": "2026-12-31T21:10:00Z",
               "p": 17.68,
-              "v": 0
-            },
-            {
-              "t": "2026-12-31T21:15:00Z",
-              "p": 17.69,
               "v": 0
             }
           ],
@@ -21465,7 +21455,7 @@
   },
   "forex_factory": {
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
-    "fetched_at_utc": "2027-01-01T19:14:44Z",
+    "fetched_at_utc": "2027-01-02T00:44:49Z",
     "red_folder_count": 1,
     "high_impact_total_count": 1,
     "relevance_filter": "Major USD macro/Fed events for US index trading",
